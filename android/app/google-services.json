@@ -1,0 +1,90 @@
+{
+  "project_info": {
+    "project_number": "1069918395489",
+    "project_id": "fish-pet-shop-91217",
+    "storage_bucket": "fish-pet-shop-91217.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1069918395489:android:c9d6db8a2021d1b6de9e20",
+        "android_client_info": {
+          "package_name": "com.example.fish_pet_shop"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1069918395489-h6t2ni4qn7d5os6iecqungpsmtf0qbep.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXOlBkF6yIsiyKEuR9wT_Pldh8IILPyAA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1069918395489-h6t2ni4qn7d5os6iecqungpsmtf0qbep.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1069918395489-gbnpvk0ctmah439ok4bdjpfqqeohopt5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fishPetShop"
+              }
+            }
+          ]
+        }
+      }
+    },
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:1069918395489:android:bed4eb506447526ede9e20",
+        "android_client_info": {
+          "package_name": "com.fishpet.shop"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "1069918395489-iabv84uq1uk02su0r3to2nugk28nlcbj.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.fishpet.shop",
+            "certificate_hash": "0dd09c4d681493da7afaf832a5080806dc13ba1a"
+          }
+        },
+        {
+          "client_id": "1069918395489-h6t2ni4qn7d5os6iecqungpsmtf0qbep.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCXOlBkF6yIsiyKEuR9wT_Pldh8IILPyAA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "1069918395489-h6t2ni4qn7d5os6iecqungpsmtf0qbep.apps.googleusercontent.com",
+              "client_type": 3
+            },
+            {
+              "client_id": "1069918395489-gbnpvk0ctmah439ok4bdjpfqqeohopt5.apps.googleusercontent.com",
+              "client_type": 2,
+              "ios_info": {
+                "bundle_id": "com.example.fishPetShop"
+              }
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
